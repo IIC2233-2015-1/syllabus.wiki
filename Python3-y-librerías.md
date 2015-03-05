@@ -1,5 +1,3 @@
-# Requerimientos 
-
 Necesitarán al menos tener instalado lo siguiente:
 * Python3
 * SimPy
