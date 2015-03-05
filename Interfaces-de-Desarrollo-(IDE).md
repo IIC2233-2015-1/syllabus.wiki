@@ -9,4 +9,4 @@ Puede que se requiera un poco de configuración antes de utilizar el interpretad
 ## [PyCharm](https://www.jetbrains.com/pycharm/)
 Es una IDE basada en [IntelliJ IDEA](https://www.jetbrains.com/idea/) que está escrita en Java. Es de fácil uso y configuración. 
 
-Cabe mencionar que es pagada después de un periodo de prueba. Sin embargo, al ser estudiantes de la universidad pueden acceder a una versión gratuita y completa accediendo al siguiente [sitio](https://www.jetbrains.com/student) e ingresando con su correo de la universidad.
+Cabe mencionar que es pagada después de un periodo de prueba. Sin embargo, al ser estudiantes de la universidad pueden acceder a una versión gratuita y completa entrando al siguiente [sitio](https://www.jetbrains.com/student) e ingresando con su correo de la universidad.
