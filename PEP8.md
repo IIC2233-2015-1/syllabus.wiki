@@ -9,7 +9,7 @@ class Parking:
     def __init__(self):
         def no_car():
                 return Car( plate ='UNKNOWN')
-        self.parking = defaultdict(no_car())
+        self.parking = defaultdict(no_car)
     def park(self, car):
         self.parking.append(car)
 
