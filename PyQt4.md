@@ -1,7 +1,7 @@
 # Cómo instalar PyQt
 
 * [Windows](#windows)
-* [Mac OS](#mac-os)
+* [OSX](#OSX)
 * [GNU/Linux](#gnulinux)
 
 ## Windows
@@ -56,7 +56,7 @@ Haz clic en Finish para terminar.
 
 ## Mac OS
 
-### Homebrew
+### OSX
 
 Primero instalamos [Homebrew](http://brew.sh/)
 ```shell
