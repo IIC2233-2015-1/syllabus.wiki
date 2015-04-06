@@ -79,6 +79,8 @@ brew link --overwrite python3
 
 En este caso depende de la distribución.
 
+* [Ubuntu](#ubuntu)
+
 ### Ubuntu
 
 ```sudo apt-get install python-qt4```
