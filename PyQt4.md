@@ -18,27 +18,27 @@
 
 #### Instalación
 
-Al abrir el instalador verás esta pantalla. Haz clic en next
+Al abrir el instalador verás esta pantalla. Haz clic en Next.
 
 ![alt text][step5]
 
-Debes leer y aceptar los términos de uso
+Debes leer y aceptar los términos de uso.
 
 ![alt text][step6]
 
-Marca todas las opciones. Después haz clic en next
+Marca todas las opciones. Después haz clic en Next.
 
 ![alt text][step7]
 
-**En este punto debes revisar en qué carpeta tienes instalado Python**. Muchas veces la sugerencia que te entrega el instalador es correcta, pero siempre es mejor verificar. Cuando lo hayas hecho, clic en next
+**En este punto debes revisar en qué carpeta tienes instalado Python**. Muchas veces la sugerencia que te entrega el instalador es correcta, pero siempre es mejor verificar. Cuando lo hayas hecho, clic en Install.
 
 ![alt text][step8]
 
-Debes esperar hasta que se complete el proceso
+Debes esperar hasta que se complete el proceso.
 
 ![alt text][step9]
 
-Haz clic en Finish para terminar
+Haz clic en Finish para terminar.
 
 ![alt text][step10]
 
