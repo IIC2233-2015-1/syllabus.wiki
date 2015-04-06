@@ -56,5 +56,23 @@ Haz clic en Finish para terminar.
 
 ## Mac OS
 
+### Homebrew
+
+Primero instalamos [Homebrew](http://brew.sh/)
+```shell
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+Luego instalamos lo que necesitamos con el comando `brew`:
+```shell
+brew install python3
+brew install sip --with-python3
+brew install pyqt --with-python3
+```
+
+Dejamos a `Python3` de `brew` como nuestro intérprete por defecto:
+```shell
+brew link --overwrite python
+```
 
 ## GNU/Linux
