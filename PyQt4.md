@@ -2,7 +2,6 @@
 
 * [Windows](#windows)
 * [OSX](#OSX)
-* [GNU/Linux](#gnulinux)
 
 ## Windows
 
@@ -74,5 +73,3 @@ Dejamos a `Python3` de `brew` como nuestro intérprete por defecto:
 ```shell
 brew link --overwrite python3
 ```
-
-## GNU/Linux
