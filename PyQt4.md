@@ -54,9 +54,9 @@ Haz clic en Finish para terminar.
 [step9]: https://raw.githubusercontent.com/jecastro1/syllabus/master/Images/PyQt/11.PNG "Etapa 9"
 [step10]: https://raw.githubusercontent.com/jecastro1/syllabus/master/Images/PyQt/12.PNG "Etapa 10"
 
-## Mac OS
+## OSX
 
-### OSX
+### [Homebrew](http://brew.sh/)
 
 Primero instalamos [Homebrew](http://brew.sh/)
 ```shell
