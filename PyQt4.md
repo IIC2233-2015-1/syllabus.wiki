@@ -72,7 +72,7 @@ brew install pyqt --with-python3
 
 Dejamos a `Python3` de `brew` como nuestro intérprete por defecto:
 ```shell
-brew link --overwrite python
+brew link --overwrite python3
 ```
 
 ## GNU/Linux
